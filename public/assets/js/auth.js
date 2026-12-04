@@ -3,7 +3,7 @@ import { get, set, remove } from './storage.js';
 import { h, modal, boton, enlaceBtn } from './ui.js';
 
 export const AVATARES = [1, 2, 3, 4, 5, 6].map(i => `assets/img/comunidad/avatar-${i}.svg`);
-const LAURA = { nombre: 'Laura Martínez', avatar: AVATARES[0] };
+const LAURA = { nombre: 'Lucia Caminos', avatar: AVATARES[0] };
 
 export const haySesion = () => get('session', { activa: false }).activa === true;
 export const perfil = () => get('profile', LAURA);
