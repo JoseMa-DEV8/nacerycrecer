@@ -1,0 +1,25 @@
+{
+  "name": "nacer-y-crecer_1",
+  "version": "1.0.0",
+  "description": "**Cuidamos de quienes cuidan.** Prototipo web de una plataforma de acompañamiento a familias durante la crianza.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoseMa-DEV8/nacerycrecer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JoseMa-DEV8/nacerycrecer/issues"
+  },
+  "homepage": "https://github.com/JoseMa-DEV8/nacerycrecer#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
