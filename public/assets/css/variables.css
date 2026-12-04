@@ -1,0 +1,14 @@
+@font-face{font-family:Nunito;src:url(../fonts/nunito-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(../fonts/nunito-800.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Jakarta;src:url(../fonts/plus-jakarta-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Jakarta;src:url(../fonts/plus-jakarta-sans-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Jakarta;src:url(../fonts/plus-jakarta-sans-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+ --azul:#B8DDF2;--rosa:#F5C4D8;--hielo:#EAF6FC;--empolvado:#FDF0F5;--calido:#FFFCF9;--blanco:#FFF;
+ --tinta:#29465B;--texto2:#536B7D;--azul-btn:#2F6F96;--rosa-btn:#A9436C;--lavanda:#E5DDF6;--borde:#E0EAF1;--menta:#E3F3EA;--crema:#FDF1D8;
+ --f-titulo:Nunito,ui-rounded,"Segoe UI",sans-serif;--f-texto:Jakarta,system-ui,-apple-system,"Segoe UI",sans-serif;
+ --r-s:12px;--r:18px;--r-l:24px;--r-full:999px;
+ --sombra:0 6px 24px rgba(41,70,91,.08);--sombra-l:0 18px 48px rgba(41,70,91,.14);
+ --e1:.5rem;--e2:1rem;--e3:1.5rem;--e4:2rem;--seccion:clamp(3.5rem,8vw,6.5rem);--ancho:1200px;--cabecera:76px;
+ --h1:clamp(2.1rem,5vw,3.6rem);--h2:clamp(1.65rem,3.4vw,2.4rem);--h3:1.18rem
+}

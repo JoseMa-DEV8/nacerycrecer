@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profesionales y consultas · Nacer y Crecer</title>
+<meta name="description" content="Profesionales y consultas en Nacer y Crecer, prototipo académico.">
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preload" href="assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="assets/js/main.js"></script>
+<script type="module" src="assets/js/professionals.js"></script>
+</head>
+<body data-page="profesionales">
+<main>
+<section class="portada"><div class="contenedor hero__grid"><div><h1>La tranquilidad de estar en buenas manos</h1><p class="lead">Pediatría, matronas y psicología perinatal en un directorio de demostración.</p><form id="buscador-portada" class="fila" role="search"><input class="entrada" style="max-width:320px" name="q" aria-label="Buscar profesional por nombre" placeholder="Busca por nombre"><button class="btn" type="submit">Buscar</button></form></div><img class="portada__img" src="assets/img/profesionales/equipo-sanitario.svg" alt="Ilustración provisional de un equipo sanitario" width="600" height="400" data-parallax></div></section><section class="seccion "><div class="contenedor"><div class="bloque tono-rosa" data-anim><div><h2>Consulta inmediata de demostración</h2><p>Así sería el modelo de atención 24/7. No hay profesionales reales conectados.</p></div><div class="fila centro"><button type="button" class="btn btn--rosa" id="inmediata" data-ico="video">Probar consulta inmediata</button></div></div><div id="directorio" class="mt"><h2>Directorio</h2><form class="filtros" id="filtros-pro"><label class="campo">Nombre<input type="search" name="q" placeholder="Ej.: Elena"></label><label class="campo">Especialidad<select name="especialidad"><option value="">Todas</option><option value="pediatria">Pediatría</option><option value="matronas">Matronas y lactancia</option><option value="psicologia">Psicología perinatal</option></select></label><label class="campo">Ordenar<select name="orden"><option value="">Recomendados</option><option value="asc">Precio: de menor a mayor</option><option value="desc">Precio: de mayor a menor</option></select></label></form><p class="suave" id="total-pro" role="status"></p><div class="grid grid--3" id="lista-pro" data-escalona></div></div><div class="fila centro mt"><a class="btn btn--suave" href="talleres.html">Talleres de preparación</a><a class="btn btn--suave" href="centros.html">Centros sanitarios</a></div></div></section>
+</main>
+<noscript><p class="centro">Esta demostración necesita JavaScript.</p></noscript>
+</body>
+</html>

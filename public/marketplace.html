@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketplace · Nacer y Crecer</title>
+<meta name="description" content="Marketplace en Nacer y Crecer, prototipo académico.">
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preload" href="assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="assets/js/main.js"></script>
+<script type="module" src="assets/js/marketplace.js"></script>
+</head>
+<body data-page="marketplace">
+<main>
+<section class="portada"><div class="contenedor hero__grid"><div><h1>Todo para crecer, con cabeza y corazón</h1><p class="lead">Productos recomendados y artículos de segunda mano entre familias.</p><form class="fila" action="productos.html" role="search"><input class="entrada" style="max-width:320px" name="q" type="search" aria-label="Buscar productos" placeholder="Buscar productos"><button class="btn" type="submit">Buscar</button></form></div><img class="portada__img" src="assets/img/guias/habitacion.svg" alt="Ilustración provisional de una habitación infantil" width="600" height="400" data-parallax></div></section><section class="seccion "><div class="contenedor"><div class="titulo-seccion" data-anim><h2>Categorías</h2></div><div class="grid grid--3" id="cats" data-escalona></div></div></section><section class="seccion seccion--hielo"><div class="contenedor"><div class="titulo-seccion" data-anim><h2>Productos destacados</h2></div><div class="grid grid--4" id="destacados"></div><p class="centro mt"><a class="btn " href="productos.html">Ver catálogo completo</a></p></div></section><section class="seccion "><div class="contenedor"><div class="titulo-seccion" data-anim><h2>Mercadillo de segunda mano</h2></div><div class="grid grid--4" id="usados"></div><p class="centro mt"><a class="btn btn--rosa" href="segunda-mano.html">Entrar en el mercadillo</a></p></div></section><section class="seccion "><div class="contenedor"><div class="bloque tono-menta"><div><h2>Economía circular en familia</h2><p>Reutilizar carritos, ropa o juguetes alarga su vida útil, facilita el ahorro y favorece un consumo responsable.</p></div><div class="panel"><h3>Antes de usar algo de segunda mano</h3><ul><li>Comprueba que no falten piezas y que no haya roturas.</li><li>Revisa cierres, arneses y frenos.</li><li>Consulta las instrucciones y posibles retiradas del fabricante.</li><li>En sillas de coche y colchones, extrema la precaución si no conoces su historial.</li><li>Limpia el artículo antes de usarlo.</li></ul></div></div></div></section>
+</main>
+<noscript><p class="centro">Esta demostración necesita JavaScript.</p></noscript>
+</body>
+</html>

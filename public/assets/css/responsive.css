@@ -1,0 +1,24 @@
+@media (max-width:1180px){
+ .hamburguesa{display:inline-grid}.acciones .solo-ancho{display:none}
+ .nav{display:block;position:fixed;inset:var(--cabecera) 0 auto 0;background:var(--calido);max-height:calc(100dvh - var(--cabecera));overflow:auto;padding:1rem;box-shadow:var(--sombra-l);opacity:0;visibility:hidden;transform:translateY(-10px);transition:.22s}
+ .nav.abierta{opacity:1;visibility:visible;transform:none}
+ .menu{flex-direction:column}.menu a,.menu button{width:100%;justify-content:space-between;padding:.85rem}
+ .sub{position:static;box-shadow:none;display:none;opacity:1;visibility:visible;transform:none}.abierto>.sub{display:block}
+ .nav .extra{display:flex}
+ .cabecera{backdrop-filter:none;background:var(--calido)}
+}
+@media (min-width:1181px){.nav .extra{display:none}}
+@media (max-width:1080px){.foro{grid-template-columns:200px minmax(0,1fr)}.foro>aside:last-child{grid-column:1/-1}.grid--4{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){
+ .hero__grid,.bloque,.ficha{grid-template-columns:minmax(0,1fr)}.grid--3,.pasos{grid-template-columns:1fr}.grid--4{grid-template-columns:repeat(2,1fr)}.grid--2{grid-template-columns:1fr}
+ .pie__grid{grid-template-columns:1fr 1fr}
+ .app{grid-template-columns:minmax(0,1fr)}.lateral{position:static;flex-direction:row;overflow-x:auto}
+}
+@media (max-width:720px){
+ .foro{grid-template-columns:minmax(0,1fr)}.foro>aside:last-child{grid-column:auto}.foro .chips{flex-direction:row;overflow-x:auto;flex-wrap:nowrap}.foro .chip{white-space:nowrap}
+ .filtros{grid-template-columns:1fr}
+ .chat{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}.chat__lista{display:flex;overflow-x:auto;border-right:0}.chat__conv{min-width:190px}
+ .flotante{position:static;margin-top:.7rem;animation:none}.estrella{display:none}
+}
+@media (max-width:540px){.pie__grid{grid-template-columns:1fr}.acciones .btn--rosa{display:none}.elige-img{grid-template-columns:repeat(4,1fr)}.logo img+img{width:112px}.logo img:first-child{width:40px}.acciones{gap:.3rem}.tabla th,.tabla td{padding:.55rem .35rem;font-size:.8rem}}
+@media (max-width:400px){.grid--4{grid-template-columns:1fr}.acciones .acc-fav{display:none}}

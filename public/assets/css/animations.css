@@ -1,0 +1,8 @@
+@keyframes latido{50%{transform:scale(1.35)}}
+@keyframes punto{50%{opacity:.25;transform:translateY(-3px)}}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(57,127,168,.45)}100%{box-shadow:0 0 0 30px rgba(57,127,168,0)}}
+@keyframes aparece{from{opacity:0;transform:scale(.6)}}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}}
+dialog[open]{animation:entra .25s}dialog.cerrando{animation:sale .18s forwards}@keyframes sale{to{opacity:0;transform:translateY(10px)}}
+.toast,.paso-anim,.msg:last-child{animation:entra .25s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

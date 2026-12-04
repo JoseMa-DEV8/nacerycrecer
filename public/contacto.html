@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto y ayuda · Nacer y Crecer</title>
+<meta name="description" content="Contacto y ayuda en Nacer y Crecer, prototipo académico.">
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preload" href="assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="assets/js/main.js"></script>
+<script type="module" src="assets/js/pages.js"></script>
+</head>
+<body data-page="contacto">
+<main>
+<section class="portada"><div class="contenedor"><h1>Contacto y ayuda</h1><p class="lead">Resolvemos dudas sobre cómo funciona la demostración.</p></div></section><section class="seccion "><div class="contenedor"><div class="alerta" role="note"><span><strong>Esta web no presta asistencia sanitaria y no debe utilizarse para emergencias.</strong> En España, ante una emergencia real, llama al <a href="tel:112">112</a>.</span></div><div class="grid grid--2"><div class="pila"><h2>Nuestros servicios</h2><p>Consultas simuladas, comunidad de familias, productos recomendados, segunda mano, guías y el plan Plus.</p><div id="faq"></div></div><div><form id="contacto" class="panel pila"><h2 class="h3">Formulario de demostración</h2><div class="campo"><label for="motivo">Motivo</label><select id="motivo" name="motivo" required><option value="">Elige un motivo</option><option>Información sobre servicios</option><option>Comunidad</option><option>Marketplace</option><option>Nacer y Crecer Plus</option><option>Otro</option></select></div><div class="campo"><label for="mensaje">Mensaje de prueba</label><textarea id="mensaje" name="mensaje" required minlength="10" maxlength="600"></textarea></div><button type="submit" class="btn">Enviar mensaje de prueba</button></form><div id="contacto-ok" class="panel centro" style="text-align:center" tabindex="-1" hidden><h2 class="h3">Prueba completada</h2><p>Tu mensaje <strong>no se ha enviado a ningún servidor</strong> ni se ha guardado.</p><button type="button" class="btn btn--suave" id="otro">Escribir otro</button></div></div></div></div></section>
+</main>
+<noscript><p class="centro">Esta demostración necesita JavaScript.</p></noscript>
+</body>
+</html>

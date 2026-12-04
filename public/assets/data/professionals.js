@@ -1,0 +1,11 @@
+const P = (id, nombre, tipo, especialidad, precio, disponibilidad, descripcion, areas, experiencia, duracion, nota, opiniones) =>
+  ({ id, nombre, tipo, especialidad, precio, disponibilidad, descripcion, areas, experiencia, duracion, nota, opiniones, imagen: `assets/img/profesionales/pro-${id}.svg` });
+export const professionals = [
+  P('1','Dra. Elena Valverde','pediatria','Pediatría',25,'Hoy por la tarde','Acompaña a las familias con explicaciones claras y mucha calma.',['Crecimiento infantil','Primeros meses','Hábitos familiares'],'12 años de experiencia ficticia en este perfil de ejemplo.',25,4.9,['Muy cercana en la explicación.','Nos sentimos escuchados.']),
+  P('2','Dr. Marcos Ibáñez','pediatria','Pediatría',18,'Mañana','Perfil pediátrico de demostración orientado a familias primerizas.',['Familias primerizas','Rutinas','Desarrollo'],'8 años de experiencia ficticia.',20,4.7,['Puntual y amable.','Fácil de entender.']),
+  P('3','Nuria Santamaría','matronas','Matronas y lactancia',22,'Hoy por la mañana','Matrona ficticia centrada en el acompañamiento al posparto.',['Lactancia','Posparto','Preparación al parto'],'10 años de experiencia ficticia.',30,4.8,['Un trato precioso.','Con mucha paciencia.']),
+  P('4','Irene Cobo','matronas','Matronas y lactancia',28,'Esta semana','Acompañamiento tranquilo durante el embarazo y la llegada del bebé.',['Embarazo','Preparación al parto','Lactancia'],'14 años de experiencia ficticia.',45,4.9,['Salimos mucho más tranquilos.','Muy recomendable la experiencia.']),
+  P('5','Lucía Herrero','psicologia','Psicología perinatal',35,'Mañana por la tarde','Un espacio amable para hablar de la maternidad y la paternidad.',['Transición a la crianza','Bienestar familiar','Organización emocional'],'9 años de experiencia ficticia.',50,4.8,['Un espacio sin juicios.','Cálida y profesional.']),
+  P('6','Daniel Ferrer','psicologia','Psicología perinatal',30,'Esta semana','Perfil de demostración enfocado en parejas y cuidadores.',['Parejas','Cuidadores','Comunicación en familia'],'7 años de experiencia ficticia.',45,4.6,['Nos ayudó a ordenar ideas.','Escucha muy bien.'])
+];
+export const specialties = { pediatria: 'Pediatría', matronas: 'Matronas y lactancia', psicologia: 'Psicología perinatal' };

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Productos recomendados · Nacer y Crecer</title>
+<meta name="description" content="Productos recomendados en Nacer y Crecer, prototipo académico.">
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preload" href="assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="assets/js/main.js"></script>
+<script type="module" src="assets/js/marketplace.js"></script>
+</head>
+<body data-page="productos">
+<main>
+<section class="portada"><div class="contenedor"><h1>Productos recomendados</h1><p class="lead">Catálogo de ejemplo con precios orientativos.</p></div></section><section class="seccion "><div class="contenedor"><form class="filtros" id="filtros"><label class="campo">Buscar<input type="search" name="q" placeholder="Ej.: cuna"></label><label class="campo">Categoría<select name="categoria"><option value="">Todas</option></select></label><label class="campo">Ordenar<select name="orden"><option value="">Recomendados</option><option value="asc">Precio: de menor a mayor</option><option value="desc">Precio: de mayor a menor</option></select></label></form><p class="suave" id="total" role="status"></p><div class="grid grid--4" id="lista" data-escalona></div></div></section>
+</main>
+<noscript><p class="centro">Esta demostración necesita JavaScript.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,9 @@
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--cabecera) + 1rem)}
+body{margin:0;background:var(--calido);color:var(--tinta);font:400 1rem/1.65 var(--f-texto);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--f-titulo);font-weight:800;line-height:1.15;margin:0 0 .6em;text-wrap:balance}
+h1{font-size:var(--h1)}h2{font-size:var(--h2)}h3{font-size:var(--h3)}h4{font-size:1rem}
+p{margin:0 0 1em}a{color:var(--azul-btn)}img{max-width:100%;display:block;height:auto}ul{padding-left:1.2rem}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--azul-btn);outline-offset:3px}
+[hidden]{display:none!important}

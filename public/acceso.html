@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acceso · Nacer y Crecer</title>
+<meta name="description" content="Acceso en Nacer y Crecer, prototipo académico.">
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preload" href="assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="assets/js/main.js"></script>
+<script type="module" src="assets/js/pages.js"></script>
+</head>
+<body data-page="acceso">
+<main>
+<section class="seccion "><div class="contenedor"><div class="ficha" style="align-items:center"><img src="assets/img/inicio/familia-acceso.svg" alt="Ilustración provisional de una familia" width="600" height="600"><div class="panel pila"><h1>Bienvenida a tu espacio</h1><div id="sesion"></div><button type="button" class="btn btn--rosa btn--bloque" data-demo data-ico="sparkles">Entrar en modo demostración</button><div class="fila" role="group" aria-label="Tipo de acceso"><button type="button" class="chip" data-vista="login">Iniciar sesión</button><button type="button" class="chip" data-vista="registro">Crear perfil</button></div><form id="login" class="pila"><p>El acceso es un estado local de demostración. No hay contraseñas ni autenticación real.</p><button type="submit" class="btn btn--bloque">Iniciar sesión simulada</button></form><form id="registro" class="pila" hidden><div class="campo"><label for="nombre">Nombre ficticio</label><input id="nombre" name="nombre" required minlength="2" maxlength="40" autocomplete="off"></div><fieldset style="border:0;padding:0;margin:0"><legend>Avatar de ejemplo</legend><div class="elige-img" style="grid-template-columns:repeat(6,1fr)"><label><input type="radio" name="avatar" value="assets/img/comunidad/avatar-1.svg" aria-label="Avatar 1" checked><img src="assets/img/comunidad/avatar-1.svg" alt="" width="80" height="80"></label><label><input type="radio" name="avatar" value="assets/img/comunidad/avatar-2.svg" aria-label="Avatar 2"><img src="assets/img/comunidad/avatar-2.svg" alt="" width="80" height="80"></label><label><input type="radio" name="avatar" value="assets/img/comunidad/avatar-3.svg" aria-label="Avatar 3"><img src="assets/img/comunidad/avatar-3.svg" alt="" width="80" height="80"></label><label><input type="radio" name="avatar" value="assets/img/comunidad/avatar-4.svg" aria-label="Avatar 4"><img src="assets/img/comunidad/avatar-4.svg" alt="" width="80" height="80"></label><label><input type="radio" name="avatar" value="assets/img/comunidad/avatar-5.svg" aria-label="Avatar 5"><img src="assets/img/comunidad/avatar-5.svg" alt="" width="80" height="80"></label><label><input type="radio" name="avatar" value="assets/img/comunidad/avatar-6.svg" aria-label="Avatar 6"><img src="assets/img/comunidad/avatar-6.svg" alt="" width="80" height="80"></label></div></fieldset><button type="submit" class="btn btn--bloque">Crear perfil y entrar</button></form><p class="suave">Prototipo académico: no introduzcas datos reales.</p></div></div></div></section>
+</main>
+<noscript><p class="centro">Esta demostración necesita JavaScript.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comunidad · Nacer y Crecer</title>
+<meta name="description" content="Comunidad en Nacer y Crecer, prototipo académico.">
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preload" href="assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/variables.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="assets/js/main.js"></script>
+<script type="module" src="assets/js/community.js"></script>
+</head>
+<body data-page="comunidad">
+<main>
+<section class="portada"><div class="contenedor"><h1>Una comunidad que acompaña</h1><p class="lead">Comparte experiencias con otras familias. Perfiles y publicaciones ficticios.</p><div class="fila"><button type="button" class="btn btn--rosa" id="crear" data-ico="plus">Crear publicación</button><button type="button" class="btn btn--suave" id="mensajes" data-ico="message-circle">Mensajes</button></div></div></section><section class="contenedor-foro"><div class="contenedor"><div id="perfil-familia" class="mt"></div><div class="foro mt"><aside aria-label="Categorías"><h2 class="h3">Categorías</h2><div class="chips" id="categorias"></div></aside><div class="pila"><label class="campo">Buscar publicaciones<input type="search" id="q-foro"></label><div class="pila" id="feed"></div></div><aside class="pila" aria-label="Temas, grupos y normas"><div class="panel"><h2 class="h3">Temas destacados</h2><ul id="destacados"></ul></div><div class="panel"><h2 class="h3">Grupos sugeridos</h2><div id="grupos"></div></div><div class="panel tono-lila"><h2 class="h3">Normas de convivencia</h2><ul><li>Trata a cada familia con respeto.</li><li>No compartas datos personales.</li><li>Las experiencias no sustituyen al consejo sanitario.</li><li>Sin publicidad.</li></ul></div></aside></div></div></section>
+</main>
+<noscript><p class="centro">Esta demostración necesita JavaScript.</p></noscript>
+</body>
+</html>
